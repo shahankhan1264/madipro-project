@@ -1,0 +1,35 @@
+.notfound-page {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.notfound-code {
+  font-size: 120px;
+  font-weight: 800;
+  color: #eef1f8;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.notfound-page h2 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.notfound-page p {
+  color: #888;
+  margin-bottom: 28px;
+  font-size: 16px;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 13px 36px;
+  background: linear-gradient(135deg, #12aaa0, #078b84);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 800;
+}

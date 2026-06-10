@@ -1,0 +1,55 @@
+  #hdiv1{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content:space-between;
+}
+#logo{
+    width: 50px;
+    
+    border-radius:0px 10px  ;
+    
+}
+#heading1{
+    color: aliceblue;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  position: sticky;   
+  top: 0;            
+  background: #222;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;     
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.content {
+  padding: 20px;
+  height: 2000px;    
+}
+
+  #f1{
+         background-color: black;
+         color: #ddd;
+    padding: 10px;
+    display: flex;
+    justify-content:center;
+    }

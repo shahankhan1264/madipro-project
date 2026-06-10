@@ -1,0 +1,287 @@
+/* =====================
+   RESET
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================
+   VARIABLES
+===================== */
+:root {
+  --gold: #f2b26a;
+  --dark-bg: #232533;
+  --text-light: #d1d1d1;
+  --white: #ffffff;
+  --font-serif: 'Playfair Display', serif;
+}
+
+/* =====================
+   HERO SECTION
+===================== */
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("../images/menu-bg.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+}
+
+
+.hero-content {
+  padding-left: 80px;
+ 
+}
+
+.hero-content h1 {
+  font-family: var(--font-serif);
+  font-size: 64px;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1.2;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar-brand {
+  font-family: var(--font-serif);
+}
+.custom-navbar {
+  background: transparent !important; /* hamesha transparent */
+  position: absolute; /* page me top pe overlay */
+  width: 100%;
+  z-index: 1000; /* content ke upar dikhne ke liye */
+}
+
+.navbar-nav .nav-link {
+  color: #fff; /* white text navbar links */
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #f2b26a; /* hover color */
+}
+
+.btn-outline-light {
+  border-color: #fff;
+  color: #fff;
+}
+
+.btn-outline-light:hover {
+  background: #fff;
+  color: #000;
+}
+
+
+
+.navbar-nav .nav-link {
+  color: var(--white);
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--gold);
+}
+
+.navbar-dark .navbar-toggler-icon {
+  background-image: url(
+    "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(242,178,106,1)' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e"
+  );
+}
+
+.about-section{
+    background: var(--dark-bg);
+    color: var(--text-light);
+}
+.menu-section {
+  background: #1f2330;
+  color: #fff;
+}
+
+/* IMAGE SIDE */
+.image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* CONTENT SIDE */
+.menu-content {
+  padding: 80px 70px;
+}
+
+.menu-title {
+  color: #f4a261;
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+/* MENU ITEMS */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.menu-item h4 {
+  color: #f4a261;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.menu-item span {
+  font-size: 35px;
+  color: #f4a261;
+  white-space: nowrap;
+}
+
+
+
+/* =====================
+   PARALLAX SECTION
+===================== */
+.parallax-section {
+  height: 80vh;
+  background:
+    linear-gradient(rgba(103, 90, 90, 0.5), rgba(0,0,0,0.5)),
+    url("../images/static-bg.jpg") center/cover no-repeat;
+  background-attachment: fixed; /* Parallax effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.parallax-section h2 {
+  font-family: var(--font-serif);
+  font-size: 56px;
+  font-weight: 600;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.parallax-section p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.parallax-section .about-btn {
+  border: 1px solid #fff;
+  color: #fff;
+}
+  .testimonial-section {
+      padding: 100px 0;
+      background: var(--dark-bg);
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      color: #f5a25d;
+      font-size: 52px;
+      margin-bottom: 30px;
+    }
+
+    .testimonial-text {
+      color: #d1d5e0;
+      line-height: 1.8;
+      max-width: 520px;
+    }
+
+    .user {
+      display: flex;
+      align-items: center;
+      margin-top: 30px;
+      gap: 15px;
+    }
+
+    .user img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .user-name {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .right-box {
+      margin-bottom: 60px;
+    }
+    .footer-section {
+  background: #1f2430;
+  font-family: 'Georgia', serif;
+}
+
+.footer-title {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.footer-call {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+.footer-call span {
+  color: #fff;
+  font-weight: bold;
+}
+
+.footer-nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-nav a:hover {
+  color: #f5a623;
+}
+
+.footer-section h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.footer-section p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.social-icons i {
+  font-size: 22px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  color: #f5a623;
+}
+
+.footer-img {
+  border-radius: 5px;
+}
+/* Carousel dropdown width */
+#tableBookingCarousel {
+    width: 250px;
+}
+
+/* Price styling for first menu item */
+.menu-item span.serif-price {
+    font-family: serif;
+}

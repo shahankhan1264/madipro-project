@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="program27.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Quiz App</h1>
+
+    <div id="timer">Time: 10</div>
+    <div id="question">Question Text</div>
+
+    <div id="options">
+        <button class="option" onclick="checkAnswer(0)"></button>
+        <button class="option" onclick="checkAnswer(1)"></button>
+        <button class="option" onclick="checkAnswer(2)"></button>
+        <button class="option" onclick="checkAnswer(3)"></button>
+    </div>
+
+    <div id="score">Score: 0</div>
+
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+</div>
+
+<script src="program27.js"></script>
+</body>
+</html>

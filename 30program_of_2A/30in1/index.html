@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website - SmartWeb</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build modern websites with HTML, CSS, Bootstrap & JavaScript - SmartWeb">
+  <meta name="keywords" content="web development, html, css, bootstrap, javascript, smartweb">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">SmartWeb</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="weather.html">API</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Tools</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="calculator.html">Calculator</a></li>
+              <li><a class="dropdown-item" href="clock.html">Clock</a></li>
+              <li><a class="dropdown-item" href="todo.html">Todo App</a></li>
+              <li><a class="dropdown-item" href="game.html">Game</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item"><button class="btn btn-outline-light ms-3" onclick="toggleTheme()">
+              🌙
+            </button></li>
+        </ul>
+
+
+
+
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🔹 Hero Section -->
+  <section class="hero">
+    <video autoplay muted loop class="hero-video" playsinline>
+      <source src="image/background.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container text-center hero-content">
+      <h1>Build Modern Websites</h1>
+      <p>HTML, CSS, Bootstrap & JavaScript Projects</p>
+      <a href="#" class="btn btn-primary">Get Started</a>
+    </div>
+  </section>
+
+  <!-- 🔹 About Section -->
+  <section class="py-5 dark-section">
+    <div class="container-fluid">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2>About Us</h2>
+          <p>
+            We create responsive and interactive websites using modern web technologies.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <img src="https://via.placeholder.com/500x300" class="img-fluid" alt="About Us">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Services -->
+  <section class="py-5 dark-section">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Services</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5>Web Design</h5>
+              <p>Modern & clean UI designs</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5>Development</h5>
+              <p>HTML, CSS, JS projects</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5>Responsive</h5>
+              <p>Mobile friendly layouts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Video Section -->
+  <section class="py-5 text-center dark-section">
+    <div class="container">
+      <h2>Watch Our Intro</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+    </div>
+  </section>
+
+ <footer class="smart-footer">
+  <div class="container-fluid">
+    <div class="row gy-4">
+
+      <!-- Brand -->
+      <div class="col-lg-4 col-md-6">
+        <h4 class="footer-brand">SmartWeb</h4>
+        <p class="footer-text">
+          SmartWeb is a modern multi-page project built with Bootstrap, APIs,
+          tools, and interactive features.
+        </p>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="col-lg-2 col-md-6">
+        <h5>Pages</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+
+      <!-- Tools -->
+      <div class="col-lg-3 col-md-6">
+        <h5>Tools</h5>
+        <ul class="footer-links">
+          <li><a href="calculator.html">Calculator</a></li>
+          <li><a href="clock.html">Clock</a></li>
+          <li><a href="todo.html">Todo App</a></li>
+          <li><a href="game.html">Game</a></li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="col-lg-3 col-md-6">
+        <h5>Connect</h5>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="text-center footer-bottom">
+      © 2026 SmartWeb | Designed & Developed by You
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="css/js/30in1.js"></script>
+  <script src="css/js/theme.js"></script>
+  <script src="css/js/index.js"></script>
+</body>
+
+</html>

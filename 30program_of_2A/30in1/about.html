@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - SmartWeb</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn about SmartWeb - Crafting Digital Experiences Since 2026">
+  <meta name="keywords" content="about, company, team, smartweb, web development">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">SmartWeb</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="weather.html">API</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Tools</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="calculator.html">Calculator</a></li>
+            <li><a class="dropdown-item" href="clock.html">Clock</a></li>
+            <li><a class="dropdown-item" href="todo.html">Todo App</a></li>
+            <li><a class="dropdown-item" href="game.html">Game</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><button class="btn btn-outline-light ms-3" onclick="toggleTheme()">🌙</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-about">
+  <video autoplay muted loop class="hero-video" playsinline>
+   
+    <source src="image/background.mp4" type="video/mp4">
+    <!-- Fallback for browsers that don't support video -->
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="container text-center hero-content">
+    <div class="fade-in">
+      <h1 class="display-4 fw-bold mb-4">About SmartWeb</h1>
+      <p class="lead mb-4">Crafting Digital Experiences Since 2026 </p>
+      <button class="btn btn-light btn-lg" onclick="scrollToSection('story')">Our Story</button>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5 stats-section">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-md-3 col-6 mb-4 fade-in">
+        <div class="counter" data-target="150">0</div>
+        <p class="text-light">Projects Completed</p>
+      </div>
+      <div class="col-md-3 col-6 mb-4 fade-in">
+        <div class="counter" data-target="50">0</div>
+        <p class="text-light">Happy Clients</p>
+      </div>
+      <div class="col-md-3 col-6 mb-4 fade-in">
+        <div class="counter" data-target="5">0</div>
+        <p class="text-light">Years Experience</p>
+      </div>
+      <div class="col-md-3 col-6 mb-4 fade-in">
+        <div class="counter" data-target="24">0</div>
+        <p class="text-light">Support Hours</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Story Section -->
+<section id="story" class="py-5 story-section">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+      <div class="col-lg-6 fade-in">
+        <h2 class="display-5 fw-bold mb-4">Our Story</h2>
+        <p class="lead mb-4">We started SmartWeb with a simple mission: to make the web more beautiful, functional, and accessible for everyone.</p>
+        <p>Our journey began in 2026 when a group of passionate developers and designers came together with a shared vision. We believe that great websites should not only look amazing but also provide exceptional user experiences.</p>
+        <div class="interactive-card card p-4 mt-4" onclick="toggleDetails('mission')">
+          <h5>🎯 Our Mission</h5>
+          <p class="mb-0">Click to learn more about what drives us</p>
+          <div id="mission" class="mt-3" style="display: none;">
+            <p class="text-muted">To empower businesses and individuals with cutting-edge web solutions that drive growth, engagement, and success in the digital world.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 fade-in ">
+        <img src="data:image/jpeg;base64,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" class="ml-5 rounded shadow " alt="Our Team">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section class="py-5 dark-section">
+  <div class="container">
+    <div class="text-center mb-5 fade-in">
+      <h2 class="display-5 fw-bold">Our Expertise</h2>
+      <p class="lead">Technologies we master to bring your ideas to life</p>
+    </div>
+    <div class="row">
+      <div class="col-lg-6 fade-in">
+        <div class="mb-4">
+          <div class="d-flex justify-content-between">
+            <span class="fw-bold">HTML/CSS</span>
+            <span>95%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="95"></div>
+          </div>
+        </div>
+        <div class="mb-4">
+          <div class="d-flex justify-content-between">
+            <span class="fw-bold">JavaScript</span>
+            <span>90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="90"></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-lg-6 fade-in">
+
+        <div class="mb-4">
+          <div class="d-flex justify-content-between">
+            <span class="fw-bold">UI/UX Design</span>
+            <span>88%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="88"></div>
+          </div>
+        </div>
+        <div class="mb-4">
+          <div class="d-flex justify-content-between">
+            <span class="fw-bold">Mobile Development</span>
+            <span>75%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="75"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline Section -->
+<section class="py-5 dark-section">
+  <div class="container">
+    <div class="text-center mb-5 fade-in">
+      <h2 class="display-5 fw-bold">Our Journey</h2>
+      <p class="lead">Key milestones in our growth</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="card-body">
+            <h5>2020 - The Beginning</h5>
+            <p>SmartWeb was founded with a vision to revolutionize web development.</p>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="card-body">
+            <h5>2021 - First Major Project</h5>
+            <p>Completed our first enterprise-level web application for a Fortune 500 company.</p>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="card-body">
+            <h5>2022 - Team Expansion</h5>
+            <p>Grew our team to 15+ talented developers and designers.</p>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="card-body">
+            <h5>2023 - Innovation Award</h5>
+            <p>Received the "Best Web Development Agency" award from Tech Innovation Council.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="py-5 dark-section">
+  <div class="container">
+    <div class="text-center mb-5 fade-in">
+      <h2 class="display-5 fw-bold">Meet Our Team</h2>
+      <p class="lead">The creative minds behind SmartWeb</p>
+    </div>
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4 fade-in">
+        <div class="team-card card">
+          <img src="https://via.placeholder.com/300x300/667eea/ffffff?text=CEO" class="card-img-top" alt="CEO">
+          <div class="card-body text-center">
+            <h5>Navdeep yadav</h5>
+            <p class="text-muted">backand developer</p>
+            <p class="small">Visionary leader with 10+ years in tech industry.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4 fade-in">
+        <div class="team-card card">
+          <img src="https://via.placeholder.com/300x300/764ba2/ffffff?text=CTO" class="card-img-top" alt="CTO">
+          <div class="card-body text-center">
+            <h5>abhijeet</h5>
+            <p class="text-muted">Designer</p>
+            <p class="small">Technical expert specializing in modern web technologies.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4 fade-in">
+        <div class="team-card card">
+          <img src="https://via.placeholder.com/300x300/667eea/ffffff?text=Designer" class="card-img-top" alt="Designer">
+          <div class="card-body text-center">
+            <h5>shahan khan</h5>
+            <p class="text-muted">Lead Designer</p>
+            <p class="small">Creative designer with an eye for beautiful user experiences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="smart-footer">
+  <div class="container-fluid">
+    <div class="row gy-4">
+
+      <!-- Brand -->
+      <div class="col-lg-4 col-md-6">
+        <h4 class="footer-brand">SmartWeb</h4>
+        <p class="footer-text">
+          SmartWeb is a modern multi-page project built with Bootstrap, APIs,
+          tools, and interactive features.
+        </p>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="col-lg-2 col-md-6">
+        <h5>Pages</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+
+      <!-- Tools -->
+      <div class="col-lg-3 col-md-6">
+        <h5>Tools</h5>
+        <ul class="footer-links">
+          <li><a href="calculator.html">Calculator</a></li>
+          <li><a href="clock.html">Clock</a></li>
+          <li><a href="todo.html">Todo App</a></li>
+          <li><a href="game.html">Game</a></li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="col-lg-3 col-md-6">
+        <h5>Connect</h5>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="text-center footer-bottom">
+      © 2026 SmartWeb | Designed & Developed by You
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+<script src="css/js/theme.js"></script>
+<script src="css/js/about.js"></script>
+</body>
+</html>

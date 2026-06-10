@@ -1,0 +1,295 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= HEADER ================= */
+#hdiv1 {
+  background-color: black;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo {
+  width: 50px;
+  border-radius: 0 10px;
+}
+
+#heading1 {
+  color: aliceblue;
+}
+
+/* ================= MAIN ================= */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* ================= BLOCK ANIMATION ================= */
+.block {
+  background-color: #333;
+  width: 500px;
+  height: 500px;
+  margin: 10px 0;
+  opacity: 0;
+  transform: scale(0.5);
+  animation: appear 0.6s ease forwards;
+}
+
+@keyframes appear {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ================= CALCULATOR ================= */
+#calculator {
+  width: 320px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.64);
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+#input1 {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+#calculatorbutten {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+#calculatorbutten button {
+  height: 50px;
+  font-size: 18px;
+  border-radius: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideIn 0.4s ease forwards;
+}
+
+#calculatorbutten button:hover {
+  background: #45a049;
+  transform: translateY(0) scale(1.15);
+}
+
+#calculatorbutten button:nth-child(n) {
+  animation-delay: calc(var(--i) * 0.05s);
+}
+
+.equal {
+  grid-column: span 4;
+  background: #4caf50 !important;
+}
+
+.equal:hover {
+  background: #43a047 !important;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= CLOCK ================= */
+#clock {
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #0d120d;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+#cdiv1,
+#cdiv2,
+#cdiv3,
+.m {
+  color: white;
+  font-size: 80px;
+}
+
+/* ================= COUNTER ================= */
+.counter-container {
+  text-align: center;
+  background-color: white;
+  padding: 30px 50px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.counter-container button {
+  padding: 10px 20px;
+  margin: 10px;
+  background: #101811;
+  color: white;
+  border-radius: 5px;
+}
+
+.counter-container button:hover {
+  background: #45a049;
+}
+
+/* ================= TODO APP ================= */
+.app {
+  background: #020617;
+  padding: 25px;
+  width: 350px;
+  border-radius: 12px;
+  color: white;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.app button {
+  padding: 10px;
+  border-radius: 6px;
+  background: #38bdf8;
+  color: black;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.filters button {
+  flex: 1;
+  margin: 0 3px;
+  background: #1e293b;
+  color: white;
+}
+
+.filters .active {
+  background: #22c55e;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: #1e293b;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions button {
+  background: transparent;
+  color: #facc15;
+  margin-left: 5px;
+}
+
+.clear {
+  width: 100%;
+  margin-top: 10px;
+  background: #ef4444 !important;
+  color: white !important;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: #111;
+  color: #ddd;
+  padding: 30px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+footer h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #bbb;
+  font-size: 14px;
+}
+
+footer a:hover {
+  color: #4caf50;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  #cdiv1,
+  #cdiv2,
+  #cdiv3,
+  .m {
+    font-size: 50px;
+  }
+}
+

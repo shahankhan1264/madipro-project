@@ -1,0 +1,57 @@
+.booking-section {
+    background: var(--dark-bg);
+    padding: 120px 0;
+    min-height: 100vh;
+}
+
+.booking-form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 50px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.form-control, .form-select {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 15px;
+}
+
+.form-control:focus, .form-select:focus {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--gold);
+    color: #fff;
+    box-shadow: 0 0 0 0.2rem rgba(242, 178, 106, 0.25);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.form-select option {
+    background: var(--dark-bg);
+    color: #fff;
+}
+
+.form-label {
+    color: var(--gold);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.booking-btn {
+    background: var(--gold);
+    border: none;
+    color: #000;
+    padding: 15px 40px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.booking-btn:hover {
+    background: #fff;
+    color: #000;
+    transform: translateY(-2px);
+}

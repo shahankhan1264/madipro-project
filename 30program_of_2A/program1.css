@@ -1,0 +1,62 @@
+#hdiv1{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content:space-between;
+}
+#logo{
+    width: 50px;
+    
+    border-radius:0px 10px  ;
+    
+}
+#heading1{
+    color: aliceblue;
+}
+#motherdiv{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    box-shadow: 1px 1px 10px 10px rgba(0, 0, 0, 0.099);
+}
+
+    table {
+      width: 100%;
+      margin: auto;
+      border-collapse: collapse;
+      
+      
+      background: white;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 12px 20px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background: black;
+      color: white;
+      font-size: 18px;
+    }
+
+    tr:hover {
+      background: #f1f1f1;
+    }
+    #bdiv4{
+        margin: 30px;
+         box-shadow: 1px 1px 10px 10px rgba(0, 0, 0, 0.333);
+         color: #0d0c0c;
+         padding: 10px;
+         border-radius: 5px;
+         background-color: rgb(249, 249, 249);
+    }
+    #f1{
+         background-color: black;
+         color: #ddd;
+    padding: 10px;
+    display: flex;
+    justify-content:center;
+    }

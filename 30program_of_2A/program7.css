@@ -1,0 +1,58 @@
+  #hdiv1{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content:space-between;
+}
+#logo{
+    width: 50px;
+    
+    border-radius:0px 10px  ;
+    
+}
+#heading1{
+    color: aliceblue;
+}
+.gallery {
+  display: flex;            
+  gap: 15px;                  
+  flex-wrap: wrap;            
+}
+
+.item {
+  flex: 1 1 200px;            
+  height: 120px;
+  background: #4caf50;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+.grid-layout {
+  display: grid;                       
+  grid-template-columns: 1fr 3fr;       
+  gap: 20px;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #333;
+  color: white;
+  padding: 20px;
+}
+
+.content {
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+
+  #f1{
+         background-color: black;
+         color: #ddd;
+    padding: 10px;
+    display: flex;
+    justify-content:center;
+    }

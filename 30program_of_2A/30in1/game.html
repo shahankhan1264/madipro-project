@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Games - SmartWeb</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fun and interactive games to challenge your mind - SmartWeb Games">
+  <meta name="keywords" content="games, fun, interactive, number guessing, memory game, smartweb">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">SmartWeb</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="weather.html">API</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Tools</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="calculator.html">Calculator</a></li>
+            <li><a class="dropdown-item" href="clock.html">Clock</a></li>
+            <li><a class="dropdown-item" href="todo.html">Todo App</a></li>
+            <li><a class="dropdown-item active" href="game.html">Game</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><button class="btn btn-outline-light ms-3" onclick="toggleTheme()">🌙</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <video autoplay muted loop class="hero-video" playsinline>
+    <source src="image/background.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="container text-center hero-content">
+    <h1>Mini Games</h1>
+    <p>Fun and interactive games to challenge your mind</p>
+    <a href="#games" class="btn btn-primary">Play Games</a>
+  </div>
+</section>
+
+<section class="py-5 dark-section" id="games">
+  <div class="container">
+    <h1 class="text-center mb-5">Mini Games</h1>
+    
+    <!-- Game Selection -->
+    <div id="gameSelection" class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card game-card" onclick="startGame('guess')">
+          <div class="card-body text-center">
+            <h5>🎯 Number Guessing</h5>
+            <p>Guess the number between 1-100</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card game-card" onclick="startGame('memory')">
+          <div class="card-body text-center">
+            <h5>🧠 Memory Game</h5>
+            <p>Match the pairs of cards</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card game-card" onclick="startGame('rps')">
+          <div class="card-body text-center">
+            <h5>✂️ Rock Paper Scissors</h5>
+            <p>Play against the computer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Game Area -->
+    <div id="gameArea" class="game-area" style="display: none;">
+      <div class="text-center mb-3">
+        <button class="btn btn-secondary" onclick="backToSelection()">← Back to Games</button>
+      </div>
+      <div id="gameContent"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="smart-footer">
+  <div class="container-fluid">
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <h4 class="footer-brand">SmartWeb</h4>
+        <p class="footer-text">SmartWeb is a modern multi-page project built with Bootstrap, APIs, tools, and interactive features.</p>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Pages</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Tools</h5>
+        <ul class="footer-links">
+          <li><a href="calculator.html">Calculator</a></li>
+          <li><a href="clock.html">Clock</a></li>
+          <li><a href="todo.html">Todo App</a></li>
+          <li><a href="game.html">Game</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Connect</h5>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-line">
+    <div class="text-center footer-bottom">© 2026 SmartWeb | Designed & Developed by You</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="css/js/theme.js"></script>
+<script src="css/js/game.js"></script>
+</body>
+</html>

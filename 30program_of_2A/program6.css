@@ -1,0 +1,103 @@
+  #hdiv1 {
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  #logo {
+    width: 50px;
+
+    border-radius: 0px 10px;
+
+  }
+
+  #heading1 {
+    color: aliceblue;
+  }
+
+  .nav-links {
+    background-color: #232526;
+    padding: 10px;
+    list-style: none;
+    display: flex;
+    gap: 25px;
+
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .nav-links a {
+    color: #d6caca;
+    text-decoration: none;
+    font-size: 20px;
+    position: relative;
+  }
+
+  .nav-links a::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    background: #000000;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+  }
+
+  .nav-links a:hover::after {
+
+    width: 100%;
+  }
+
+  #f1 {
+    background-color: black;
+    color: #ddd;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .card {
+    margin-left:25% ;
+    margin-bottom: 10%;
+    margin-top: 10%;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .table {
+    width: 90%;
+    border-collapse: collapse;
+    display: flex;
+    justify-content: center;
+  }
+
+
+  .table th,
+  .table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+
+
+  .table tr:nth-child(even) {
+    background: #f1f5f9;
+  }
+
+
+  .table tr:nth-child(odd) {
+    background: #e2e8f0;
+  }
+
+
+  .table th {
+    background: #38bdf8;
+  }
+ 
+
+  body {
+    background: #edecec;
+  }

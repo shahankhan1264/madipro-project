@@ -1,0 +1,52 @@
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background-color: #000;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+}
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* Common Box Style */
+.box {
+  padding: 20px;
+  margin: 8px 0;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  border-radius: 5px;
+}
+
+/* Layout Colors */
+.col-left { background-color: #0d6efd; }
+.col-right { background-color: #198754; }
+.col-main { background-color: #fd7e14; }
+.col-sidebar { background-color: #6f42c1; }
+.col-header { background-color: #dc3545; }
+.col-footer { background-color: #343a40; }
+
+.col-card1 { background-color: #20c997; }
+.col-card2 { background-color: #ffc107; color: black; }
+.col-card3 { background-color: #0dcaf0; }
+.col-card4 { background-color: #6610f2; }
+
+.col-image { background-color: #198754; }
+.col-text { background-color: #adb5bd; color: black; }
+
+.col-news { background-color: #e83e8c; }
+.col-article { background-color: #fd7e14; }
+.col-ads { background-color: #6c757d; }
+
+
+

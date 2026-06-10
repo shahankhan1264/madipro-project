@@ -1,0 +1,57 @@
+#hdiv1{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content:space-between;
+}
+#logo{
+    width: 50px;
+    
+    border-radius:0px 10px  ;
+    
+}
+#heading1{
+    color: aliceblue;
+}
+.formdivmother {
+    box-shadow: 1px 1px 10px 10px rgba(0, 0, 0, 0.351);
+    padding: 20px;
+    margin: 20px auto;
+    width: 90%;       
+    max-width: 500px; 
+    border-radius: 10px;
+    gap: 20px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;   
+    justify-content: center;
+}
+
+
+.twodivwrapper {
+    display: flex;
+    gap: 20px;
+}
+#formdiv3 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+   
+
+  #f1{
+         background-color: black;
+         color: #ddd;
+    padding: 10px;
+    display: flex;
+    justify-content:center;
+    }
+ #b1:hover, 
+#b2:hover {
+    background-color: #140101;
+    color: rgb(255, 255, 255);
+    transform: scale(1.35);
+}

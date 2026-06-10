@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program 22</title>
+  <link rel="stylesheet" href="program22.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div id="hdiv1" class="slide-left">
+      <img src="s.png" alt="Logo" id="logo" />
+      <h1 id="heading1">Program 22</h1>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+
+    <!-- ========== CALCULATOR ========== -->
+    <section>
+      <h2>Calculator</h2>
+
+      <div id="calculator">
+        <input type="text" id="input1" readonly />
+
+        <div id="calculatorbutten">
+          <button data-value="7" style="--i:1">7</button>
+          <button data-value="8" style="--i:2">8</button>
+          <button data-value="9" style="--i:3">9</button>
+          <button data-value="%" style="--i:4">%</button>
+
+          <button data-value="4" style="--i:5">4</button>
+          <button data-value="5" style="--i:6">5</button>
+          <button data-value="6" style="--i:7">6</button>
+          <button data-value="*" style="--i:8">×</button>
+
+          <button data-value="1" style="--i:9">1</button>
+          <button data-value="2" style="--i:10">2</button>
+          <button data-value="3" style="--i:11">3</button>
+          <button data-value="-" style="--i:12">−</button>
+
+          <button id="clear" style="--i:13">C</button>
+          <button data-value="0" style="--i:14">0</button>
+          <button data-value="." style="--i:15">.</button>
+          <button data-value="+" style="--i:16">+</button>
+
+          <button id="equal" class="equal" style="--i:17">=</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CLOCK ========== -->
+    <section>
+      <h2>Digital Clock</h2>
+
+      <div id="clock">
+        <div id="cdiv1">00</div>
+        <div class="m">:</div>
+        <div id="cdiv2">00</div>
+        <div class="m">:</div>
+        <div id="cdiv3">00</div>
+      </div>
+    </section>
+
+    <!-- ========== COUNTER ========== -->
+    <section>
+      <h2>Counter</h2>
+
+      <div class="counter-container">
+        <h3>Count: <span id="counter">0</span></h3>
+        <button id="start">Start</button>
+        <button id="stop">Stop</button>
+        <button id="reset">Reset</button>
+      </div>
+    </section>
+
+    <!-- ========== TODO LIST ========== -->
+    <section>
+      <h2>To-Do List</h2>
+
+      <div class="app">
+        <div class="input-box">
+          <input type="text" id="taskInput" placeholder="Add a new task..." />
+          <button id="addBtn">Add</button>
+        </div>
+
+        <div class="filters">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="pending">Pending</button>
+          <button data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button id="clearCompleted" class="clear">Clear Completed</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="footer-container">
+
+      <div>
+        <h3>About</h3>
+        <p>Modern & print-friendly resume website.</p>
+      </div>
+
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Help</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>Email: shahanofficial313@gmail.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 Shahan Khan
+    </div>
+  </footer>
+
+  <script src="program22.js"></script>
+</body>
+</html>
